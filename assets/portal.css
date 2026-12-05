@@ -1,0 +1,56 @@
+/* ForeUnder portal: login screens, buttons, staff tools. Clubhouse palette from the sim brand standard. */
+:root{--cg:#0d3324;--brass:#c9a227;--lgold:#f0d77c;--dgold:#5e4610;--navy:#0f2a4a;--ox:#4a1015;--parch:#f3ead2}
+.hidden{display:none!important}
+.crest-img{height:58px;width:auto;flex:none;display:block}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top,#164a35 0%,var(--cg) 55%,#071d15 100%)}
+.login{width:min(420px,100%);background:#fbf7ea;color:#1d2a22;border-radius:16px;border:2px solid var(--brass);box-shadow:0 20px 60px #0008;overflow:hidden}
+.login .lhead{background:var(--cg);padding:22px 24px 18px;text-align:center;border-bottom:3px solid var(--brass)}
+.login .lhead img{height:92px;width:auto}
+.login h1{font:700 20px/1.2 Cinzel,Georgia,serif;letter-spacing:.08em;color:var(--lgold);margin:10px 0 0}
+.login form{padding:22px 24px 24px;display:grid;gap:14px}
+.login label{font:600 13px Inter,sans-serif;color:#5e665f;display:grid;gap:6px}
+.login input{font:500 18px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid #ddd4ba;background:#fff;color:#1d2a22;min-height:48px}
+.login input:focus{outline:3px solid var(--brass);outline-offset:1px;border-color:var(--brass)}
+.login .pin{letter-spacing:.5em;text-align:center;font-size:24px}
+.login .help{font-size:13px;color:#5e665f;text-align:center;margin:0}
+.msg{border-radius:10px;padding:10px 12px;font-size:14px;margin:0}
+.msg.err{background:#f8e1e1;color:#6b1111;border:1px solid #e3b4b4}
+.msg.ok{background:#e2f1e7;color:#174d2c;border:1px solid #b5d8c1}
+.btn{font:600 14px Cinzel,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid var(--brass);cursor:pointer;background:linear-gradient(#f0d77c,#c9a227);color:#2b1d05;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn:hover{filter:brightness(1.05)}.btn:disabled{opacity:.55;cursor:wait}
+.btn.ghost{background:transparent;color:#e6dab8;border-color:#f0d77c88}
+.btn.plain{background:#fff;color:var(--navy);border-color:#ddd4ba}
+.btn.small{min-height:36px;padding:0 12px;font-size:12px}
+.btn:focus-visible{outline:3px solid var(--lgold);outline-offset:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.coach{background:light-dark(#f6e7b4,#3a2f0d);border:1px solid var(--brass);border-radius:12px;padding:14px 16px;margin:0 0 18px}
+.coach h2{margin:0 0 6px}.coach p{margin:0;white-space:pre-wrap}
+.empty{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;text-align:center}
+
+/* staff */
+.staff-nav{display:flex;gap:8px;flex-wrap:wrap;padding-top:16px}
+.staff-nav button{min-height:40px;padding:0 14px;border-radius:8px;border:1.5px solid #f0d77c66;background:transparent;color:#e6dab8;font:500 14px Inter,sans-serif;cursor:pointer}
+.staff-nav button[aria-pressed=true]{background:var(--brass);color:#2b1d05;border-color:var(--brass)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card h3{font:700 16px Cinzel,Georgia,serif;letter-spacing:.04em;margin:0 0 4px}
+.card .meta{font-size:13px;color:var(--mute)}
+.flag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;background:#f8e1e1;color:#6b1111;margin:6px 6px 0 0}
+.flag.gold{background:#f6e7b4;color:#4a3a06}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end}
+.form label{font-size:13px;color:var(--mute);display:grid;gap:5px}
+.form input,.form select,.form textarea,.tagtbl input,.tagtbl select{font:500 15px Inter,sans-serif;padding:9px 10px;border-radius:8px;border:1.5px solid var(--line);background:light-dark(#fff,#0a281d);color:var(--ink);min-height:42px;width:100%}
+.form textarea{min-height:110px;resize:vertical;grid-column:1/-1}
+.form .wide{grid-column:1/-1}
+.tagtbl td,.tagtbl th{padding:5px 6px}
+.tagtbl input{min-height:34px;padding:5px 7px;font-size:14px}
+.tagtbl select{min-height:34px;padding:4px 6px;font-size:14px;width:auto}
+.tagtbl tr.changed td{background:light-dark(#fff6d6,#3a2f0d)}
+.tagtbl tr.bad td:not(:first-child){color:var(--mute)}
+.sticky-save{position:sticky;bottom:0;background:var(--bg);padding:12px 0;border-top:1px solid var(--line);margin-top:10px}
+.kv{font-size:14px;color:var(--mute)}
+.section{margin-top:18px}
+.sel select{min-width:0}
+@media(max-width:760px){.crest-img{height:46px}}
+@media print{header .sel,header .tabs,.actions,.btn{display:none!important}}
+.panel select,main .actions select{background:light-dark(#fff,#0a281d);color:var(--ink);border:1.5px solid var(--line);min-height:36px;padding:4px 8px;font:500 14px Inter,sans-serif}

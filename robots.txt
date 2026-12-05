@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /sim/
+Disallow: /members/
+Disallow: /staff/
+Disallow: /api/
 
 Sitemap: https://foreundergolfusa.com/sitemap.xml

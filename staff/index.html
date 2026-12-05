@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Staff · ForeUnder Golf</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/shot-report.css">
+<link rel="stylesheet" href="/assets/portal.css">
+</head><body>
+
+<div id="login" class="login-wrap hidden">
+  <div class="login">
+    <div class="lhead"><img src="/logo.png" alt="ForeUnder Golf USA"><h1>Staff</h1></div>
+    <form id="lf" novalidate>
+      <label>Username<input id="user" autocomplete="username" autocapitalize="none" required></label>
+      <label>Password<input id="pass" type="password" autocomplete="current-password" required></label>
+      <p id="lmsg" class="msg err hidden" role="alert"></p>
+      <button class="btn" id="lbtn" type="submit">Sign in</button>
+    </form>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+<header class="band"><div class="wrap">
+  <div class="top">
+    <img class="crest-img" src="/logo.png" alt="ForeUnder Golf USA">
+    <div><h1>ForeUnder Staff</h1><div class="who" id="who"></div></div>
+    <div class="sel"><button class="btn ghost small" id="logout" type="button">Sign out</button></div>
+  </div>
+  <nav class="staff-nav" id="nav" aria-label="Staff sections">
+    <button type="button" data-v="dash">Dashboard</button>
+    <button type="button" data-v="members">Members</button>
+    <button type="button" data-v="import">Import shots</button>
+    <button type="button" data-v="team" class="owner-only">Team</button>
+  </nav>
+</div></header>
+<main class="band"><div class="wrap">
+  <p id="toast" class="msg hidden" role="status"></p>
+  <div id="view"></div>
+</div></main>
+</div>
+
+<script src="/assets/staff.js"></script>
+</body></html>
