@@ -2,3 +2,15 @@
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
   X-Robots-Tag: noindex
+/members/*
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+  Referrer-Policy: same-origin
+  Cache-Control: no-cache
+/staff/*
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+  Referrer-Policy: same-origin
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: no-cache

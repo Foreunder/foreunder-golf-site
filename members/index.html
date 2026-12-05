@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Members · ForeUnder Golf</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/shot-report.css">
+<link rel="stylesheet" href="/assets/portal.css">
+</head><body>
+
+<div id="login" class="login-wrap hidden">
+  <div class="login">
+    <div class="lhead"><img src="/logo.png" alt="ForeUnder Golf USA"><h1>Members</h1></div>
+    <form id="lf" autocomplete="off" novalidate>
+      <label>Last name<input id="last" name="last" autocomplete="family-name" autocapitalize="words" required></label>
+      <label>4-digit PIN<input id="pin" class="pin" name="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required></label>
+      <p id="lmsg" class="msg err hidden" role="alert"></p>
+      <button class="btn" id="lbtn" type="submit">Open my shot report</button>
+      <p class="help">Forgot your PIN? Call or text <a href="tel:4023501239">(402) 350-1239</a>.</p>
+    </form>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+<header class="band"><div class="wrap">
+<div class="top">
+<img class="crest-img" src="/logo.png" alt="ForeUnder Golf USA">
+<div><h1>ForeUnder Shot Report</h1><div class="who" id="who"></div></div>
+<div class="sel"><label for="sess" style="font-size:14px;color:#e6dab8">Session</label><select id="sess"></select></div>
+</div>
+<div class="actions" style="padding-top:14px">
+  <a class="btn small" id="pdf" href="#" download>Download PDF</a>
+  <button class="btn ghost small" id="logout" type="button">Sign out</button>
+  <span id="staffview" class="hidden" style="color:#e6dab8;font-size:13px">Staff view · <a href="/staff/" style="color:#f0d77c">back to staff</a></span>
+</div>
+<div class="tabs" id="tabs" role="toolbar" aria-label="Club"></div>
+</div></header>
+
+<main class="band"><div class="wrap">
+<section class="coach hidden" id="coach"><h2>Coach's note</h2><p id="coachtext"></p></section>
+<div id="nodata" class="empty hidden"><h2>No sessions yet</h2><p class="cap">Your shots show up here after your first session on the ForeUnder sim.</p></div>
+<div id="report">
+<p class="note" id="note" hidden></p>
+<div id="clubview"><div class="kpis" id="kpis"></div>
+<div class="grid2">
+<section class="panel"><h2>Ball flight</h2><div class="fig" id="flight"><svg></svg></div><p class="cap" id="flightcap"></p></section>
+<section class="panel"><h2>Dispersion</h2><div class="fig" id="disp"><svg></svg></div><p class="cap" id="dispcap"></p></section>
+</div>
+<section class="panel" style="margin-top:12px"><h2>Min, average and best</h2><div class="scroll"><table id="mm"></table></div><p class="cap">Averages use valid shots only. Misreads (smash factor far from what the club can produce) are excluded and struck through in the shot list.</p></section>
+<div class="grid2">
+<section class="panel"><h2>What to work on next</h2><ul class="work" id="work"></ul></section>
+<section class="panel"><h2>Progress with this club</h2><div class="fig sm" id="prog"><svg></svg></div><p class="cap" id="progcap"></p></section>
+</div>
+<section class="panel" style="margin-top:12px"><h2>Every shot</h2><div class="scroll"><table id="shots"></table></div></section></div>
+<div id="sumview" hidden><div class="scope" id="scope" role="toolbar" aria-label="Summary scope"></div><div id="sumbody"></div></div>
+</div>
+</div></main>
+<footer class="band" style="padding-top:0"><div class="wrap">ForeUnder Golf · Garmin R10 on GSPro · Smash factor = ball speed ÷ club speed. Tour benchmarks are TrackMan PGA Tour averages.</div></footer>
+</div>
+
+<script src="/assets/shot-report.js"></script>
+<script src="/assets/members.js"></script>
+</body></html>

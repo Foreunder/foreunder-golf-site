@@ -1,0 +1,35 @@
+# Netlify config. The static site still publishes from the repo root with no build step;
+# Netlify installs package.json dependencies and bundles netlify/functions on its own.
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Source files that sit in the repo root but must never be served as pages.
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/sim-pc/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/tests/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/node_modules/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package*"
+  to = "/404"
+  status = 404
+  force = true
